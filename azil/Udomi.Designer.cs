@@ -35,7 +35,7 @@
             // lstPrikaz
             // 
             this.lstPrikaz.FormattingEnabled = true;
-            this.lstPrikaz.Location = new System.Drawing.Point(12, 27);
+            this.lstPrikaz.Location = new System.Drawing.Point(12, 38);
             this.lstPrikaz.Name = "lstPrikaz";
             this.lstPrikaz.Size = new System.Drawing.Size(227, 82);
             this.lstPrikaz.TabIndex = 0;
