@@ -50,6 +50,7 @@
             this.lstPregled.Name = "lstPregled";
             this.lstPregled.Size = new System.Drawing.Size(253, 95);
             this.lstPregled.TabIndex = 1;
+            this.lstPregled.SelectedIndexChanged += new System.EventHandler(this.lstPregled_SelectedIndexChanged);
             // 
             // btnReset
             // 
@@ -59,6 +60,7 @@
             this.btnReset.TabIndex = 2;
             this.btnReset.Text = "Reset";
             this.btnReset.UseVisualStyleBackColor = true;
+            this.btnReset.Click += new System.EventHandler(this.btnReset_Click);
             // 
             // Filtriranje
             // 

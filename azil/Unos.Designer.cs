@@ -53,6 +53,7 @@
             this.txtIme.Size = new System.Drawing.Size(131, 20);
             this.txtIme.TabIndex = 0;
             this.txtIme.Text = "Ime";
+            this.txtIme.TextChanged += new System.EventHandler(this.txtIme_TextChanged);
             // 
             // txtVrsta
             // 
@@ -61,6 +62,7 @@
             this.txtVrsta.Size = new System.Drawing.Size(131, 20);
             this.txtVrsta.TabIndex = 1;
             this.txtVrsta.Text = "Vrsta";
+            this.txtVrsta.TextChanged += new System.EventHandler(this.txtVrsta_TextChanged);
             // 
             // txtPasmina
             // 
@@ -69,6 +71,7 @@
             this.txtPasmina.Size = new System.Drawing.Size(131, 20);
             this.txtPasmina.TabIndex = 2;
             this.txtPasmina.Text = "Pasmina";
+            this.txtPasmina.TextChanged += new System.EventHandler(this.txtPasmina_TextChanged);
             // 
             // rbM
             // 
@@ -80,6 +83,7 @@
             this.rbM.TabStop = true;
             this.rbM.Text = "M";
             this.rbM.UseVisualStyleBackColor = true;
+            this.rbM.CheckedChanged += new System.EventHandler(this.rbM_CheckedChanged);
             // 
             // rbZ
             // 
@@ -91,6 +95,7 @@
             this.rbZ.TabStop = true;
             this.rbZ.Text = "Ž";
             this.rbZ.UseVisualStyleBackColor = true;
+            this.rbZ.CheckedChanged += new System.EventHandler(this.rbZ_CheckedChanged);
             // 
             // nud1
             // 
@@ -98,6 +103,7 @@
             this.nud1.Name = "nud1";
             this.nud1.Size = new System.Drawing.Size(53, 20);
             this.nud1.TabIndex = 5;
+            this.nud1.ValueChanged += new System.EventHandler(this.nud1_ValueChanged);
             // 
             // dateTimePicker1
             // 
@@ -105,6 +111,7 @@
             this.dateTimePicker1.Name = "dateTimePicker1";
             this.dateTimePicker1.Size = new System.Drawing.Size(131, 20);
             this.dateTimePicker1.TabIndex = 6;
+            this.dateTimePicker1.ValueChanged += new System.EventHandler(this.dateTimePicker1_ValueChanged);
             // 
             // cbCijep
             // 
@@ -115,6 +122,7 @@
             this.cbCijep.TabIndex = 7;
             this.cbCijep.Text = "Cijepljen";
             this.cbCijep.UseVisualStyleBackColor = true;
+            this.cbCijep.CheckedChanged += new System.EventHandler(this.cbCijep_CheckedChanged);
             // 
             // cbKast
             // 
@@ -125,6 +133,7 @@
             this.cbKast.TabIndex = 8;
             this.cbKast.Text = "Kastriran";
             this.cbKast.UseVisualStyleBackColor = true;
+            this.cbKast.CheckedChanged += new System.EventHandler(this.cbKast_CheckedChanged);
             // 
             // txtNapomena
             // 
@@ -133,6 +142,7 @@
             this.txtNapomena.Size = new System.Drawing.Size(131, 20);
             this.txtNapomena.TabIndex = 9;
             this.txtNapomena.Text = "Napomena";
+            this.txtNapomena.TextChanged += new System.EventHandler(this.txtNapomena_TextChanged);
             // 
             // openFileDialog1
             // 
@@ -145,6 +155,7 @@
             this.pb.Size = new System.Drawing.Size(138, 140);
             this.pb.TabIndex = 10;
             this.pb.TabStop = false;
+            this.pb.Click += new System.EventHandler(this.pb_Click);
             // 
             // btnSpremi
             // 
@@ -154,6 +165,7 @@
             this.btnSpremi.TabIndex = 11;
             this.btnSpremi.Text = "Spremi";
             this.btnSpremi.UseVisualStyleBackColor = true;
+            this.btnSpremi.Click += new System.EventHandler(this.btnSpremi_Click);
             // 
             // btnUcitaj
             // 

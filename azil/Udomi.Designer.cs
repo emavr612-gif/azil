@@ -35,14 +35,14 @@
             // lstPrikaz
             // 
             this.lstPrikaz.FormattingEnabled = true;
-            this.lstPrikaz.Location = new System.Drawing.Point(12, 38);
+            this.lstPrikaz.Location = new System.Drawing.Point(12, 52);
             this.lstPrikaz.Name = "lstPrikaz";
             this.lstPrikaz.Size = new System.Drawing.Size(227, 82);
             this.lstPrikaz.TabIndex = 0;
             // 
             // dtpUdom
             // 
-            this.dtpUdom.Location = new System.Drawing.Point(268, 27);
+            this.dtpUdom.Location = new System.Drawing.Point(12, 26);
             this.dtpUdom.Name = "dtpUdom";
             this.dtpUdom.Size = new System.Drawing.Size(200, 20);
             this.dtpUdom.TabIndex = 1;
@@ -51,7 +51,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(261, 176);
             this.Controls.Add(this.dtpUdom);
             this.Controls.Add(this.lstPrikaz);
             this.Name = "Udomi";

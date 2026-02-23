@@ -44,6 +44,7 @@
             this.btnUnos.TabIndex = 0;
             this.btnUnos.Text = "Unos";
             this.btnUnos.UseVisualStyleBackColor = true;
+            this.btnUnos.Click += new System.EventHandler(this.btnUnos_Click);
             // 
             // btnPregled
             // 
@@ -53,6 +54,7 @@
             this.btnPregled.TabIndex = 1;
             this.btnPregled.Text = "Pregled";
             this.btnPregled.UseVisualStyleBackColor = true;
+            this.btnPregled.Click += new System.EventHandler(this.btnPregled_Click);
             // 
             // btnFilt
             // 
@@ -62,6 +64,7 @@
             this.btnFilt.TabIndex = 2;
             this.btnFilt.Text = "Filtriranje";
             this.btnFilt.UseVisualStyleBackColor = true;
+            this.btnFilt.Click += new System.EventHandler(this.btnFilt_Click);
             // 
             // btnUdom
             // 
@@ -71,6 +74,7 @@
             this.btnUdom.TabIndex = 3;
             this.btnUdom.Text = "Udomljavanje";
             this.btnUdom.UseVisualStyleBackColor = true;
+            this.btnUdom.Click += new System.EventHandler(this.btnUdom_Click);
             // 
             // btnStat
             // 
@@ -80,7 +84,7 @@
             this.btnStat.TabIndex = 4;
             this.btnStat.Text = "Statistika";
             this.btnStat.UseVisualStyleBackColor = true;
-            this.btnStat.Click += new System.EventHandler(this.button5_Click);
+            this.btnStat.Click += new System.EventHandler(this.btnStat_Click);
             // 
             // btnIzlaz
             // 
@@ -90,6 +94,7 @@
             this.btnIzlaz.TabIndex = 5;
             this.btnIzlaz.Text = "Izlaz";
             this.btnIzlaz.UseVisualStyleBackColor = true;
+            this.btnIzlaz.Click += new System.EventHandler(this.btnIzlaz_Click);
             // 
             // Pocetna
             // 

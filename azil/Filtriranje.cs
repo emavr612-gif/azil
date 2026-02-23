@@ -21,5 +21,15 @@ namespace azil
         {
 
         }
+
+        private void lstPregled_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnReset_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
