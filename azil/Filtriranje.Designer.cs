@@ -41,7 +41,7 @@
             this.cb1.Size = new System.Drawing.Size(121, 21);
             this.cb1.TabIndex = 0;
             this.cb1.Text = "Pretraži";
-            this.cb1.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
+            this.cb1.SelectedIndexChanged += new System.EventHandler(this.cb1_SelectedIndexChanged);
             // 
             // lstPregled
             // 
@@ -50,7 +50,7 @@
             this.lstPregled.Name = "lstPregled";
             this.lstPregled.Size = new System.Drawing.Size(253, 95);
             this.lstPregled.TabIndex = 1;
-            this.lstPregled.SelectedIndexChanged += new System.EventHandler(this.lstPregled_SelectedIndexChanged);
+            this.lstPregled.SelectedIndexChanged += new System.EventHandler(this.lstPregled_SelectedIndexChanged_1);
             // 
             // btnReset
             // 

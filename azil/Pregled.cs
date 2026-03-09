@@ -43,5 +43,10 @@ namespace azil
         {
 
         }
+
+        private void Pregled_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

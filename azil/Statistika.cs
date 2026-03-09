@@ -16,5 +16,17 @@ namespace azil
         {
             InitializeComponent();
         }
+
+        private void lstStats_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            lstStats.Items.Clear();
+
+            List<string> stat = Admin.DohvatiStatistiku();
+
+            foreach (string s in stat)
+            {
+                lstStats.Items.Add(s);
+            }
+        }
     }
 }

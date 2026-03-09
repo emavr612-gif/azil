@@ -21,11 +21,12 @@ namespace azil
         string Slika = "";
         private void btnUcitaj_Click(object sender, EventArgs e)
         {
-            openFileDialog1.Filter = "Slike (*.jpg; *.png)|*.jpg; *.png";
+            openFileDialog1.Filter = "image Files|*.jpg;* jpeg;*.png";
 
             if (openFileDialog1.ShowDialog() == DialogResult.OK)
             {
-                pb.Image = Image.FromFile(openFileDialog1.FileName);
+                Slika = openFileDialog1.FileName;
+                pb.Image = Image.FromFile(Slika);
             }
         }
 

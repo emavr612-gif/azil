@@ -39,15 +39,15 @@
             this.lstZapisi.FormattingEnabled = true;
             this.lstZapisi.Location = new System.Drawing.Point(27, 26);
             this.lstZapisi.Name = "lstZapisi";
-            this.lstZapisi.Size = new System.Drawing.Size(213, 108);
+            this.lstZapisi.Size = new System.Drawing.Size(300, 108);
             this.lstZapisi.TabIndex = 0;
             this.lstZapisi.SelectedIndexChanged += new System.EventHandler(this.lstZapisi_SelectedIndexChanged);
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Location = new System.Drawing.Point(257, 26);
+            this.pictureBox1.Location = new System.Drawing.Point(367, 26);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(207, 221);
+            this.pictureBox1.Size = new System.Drawing.Size(131, 146);
             this.pictureBox1.TabIndex = 1;
             this.pictureBox1.TabStop = false;
             this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
@@ -57,19 +57,20 @@
             this.listBox1.FormattingEnabled = true;
             this.listBox1.Location = new System.Drawing.Point(27, 152);
             this.listBox1.Name = "listBox1";
-            this.listBox1.Size = new System.Drawing.Size(213, 95);
+            this.listBox1.Size = new System.Drawing.Size(300, 95);
             this.listBox1.TabIndex = 2;
             // 
             // Pregled
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(487, 271);
+            this.ClientSize = new System.Drawing.Size(529, 271);
             this.Controls.Add(this.listBox1);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.lstZapisi);
             this.Name = "Pregled";
             this.Text = "Pregled";
+            this.Load += new System.EventHandler(this.Pregled_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 
