@@ -28,50 +28,53 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.cb1 = new System.Windows.Forms.ComboBox();
-            this.lstPregled = new System.Windows.Forms.ListBox();
-            this.btnReset = new System.Windows.Forms.Button();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Filtriranje));
+            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.listBox1 = new System.Windows.Forms.ListBox();
+            this.button1 = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // cb1
+            // comboBox1
             // 
-            this.cb1.FormattingEnabled = true;
-            this.cb1.Location = new System.Drawing.Point(30, 28);
-            this.cb1.Name = "cb1";
-            this.cb1.Size = new System.Drawing.Size(121, 21);
-            this.cb1.TabIndex = 0;
-            this.cb1.Text = "Pretraži";
-            this.cb1.SelectedIndexChanged += new System.EventHandler(this.cb1_SelectedIndexChanged);
+            this.comboBox1.FormattingEnabled = true;
+            this.comboBox1.Items.AddRange(new object[] {
+            "pas",
+            "macka"});
+            this.comboBox1.Location = new System.Drawing.Point(30, 38);
+            this.comboBox1.Name = "comboBox1";
+            this.comboBox1.Size = new System.Drawing.Size(306, 28);
+            this.comboBox1.TabIndex = 0;
+            this.comboBox1.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
             // 
-            // lstPregled
+            // listBox1
             // 
-            this.lstPregled.FormattingEnabled = true;
-            this.lstPregled.Location = new System.Drawing.Point(31, 65);
-            this.lstPregled.Name = "lstPregled";
-            this.lstPregled.Size = new System.Drawing.Size(253, 95);
-            this.lstPregled.TabIndex = 1;
-            this.lstPregled.SelectedIndexChanged += new System.EventHandler(this.lstPregled_SelectedIndexChanged_1);
+            this.listBox1.FormattingEnabled = true;
+            this.listBox1.ItemHeight = 20;
+            this.listBox1.Location = new System.Drawing.Point(30, 85);
+            this.listBox1.Name = "listBox1";
+            this.listBox1.Size = new System.Drawing.Size(475, 184);
+            this.listBox1.TabIndex = 1;
+            this.listBox1.SelectedIndexChanged += new System.EventHandler(this.listBox1_SelectedindexChanged);
             // 
-            // btnReset
+            // button1
             // 
-            this.btnReset.Location = new System.Drawing.Point(189, 28);
-            this.btnReset.Name = "btnReset";
-            this.btnReset.Size = new System.Drawing.Size(75, 23);
-            this.btnReset.TabIndex = 2;
-            this.btnReset.Text = "Reset";
-            this.btnReset.UseVisualStyleBackColor = true;
-            this.btnReset.Click += new System.EventHandler(this.btnReset_Click);
+            this.button1.Location = new System.Drawing.Point(352, 32);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(153, 38);
+            this.button1.TabIndex = 2;
+            this.button1.Text = "Filtriraj";
+            this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // Filtriranje
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(312, 188);
-            this.Controls.Add(this.btnReset);
-            this.Controls.Add(this.lstPregled);
-            this.Controls.Add(this.cb1);
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.ClientSize = new System.Drawing.Size(547, 309);
+            this.Controls.Add(this.button1);
+            this.Controls.Add(this.listBox1);
+            this.Controls.Add(this.comboBox1);
             this.Name = "Filtriranje";
-            this.Text = "Filtriranje";
+            this.Load += new System.EventHandler(this.Filtriranje_Load_1);
             this.ResumeLayout(false);
 
         }
@@ -81,5 +84,8 @@
         private System.Windows.Forms.ComboBox cb1;
         private System.Windows.Forms.ListBox lstPregled;
         private System.Windows.Forms.Button btnReset;
+        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.ListBox listBox1;
+        private System.Windows.Forms.Button button1;
     }
 }

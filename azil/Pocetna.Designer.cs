@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Pocetna));
             this.btnUnos = new System.Windows.Forms.Button();
             this.btnPregled = new System.Windows.Forms.Button();
             this.btnFilt = new System.Windows.Forms.Button();
@@ -38,9 +39,10 @@
             // 
             // btnUnos
             // 
-            this.btnUnos.Location = new System.Drawing.Point(35, 35);
+            this.btnUnos.Location = new System.Drawing.Point(52, 54);
+            this.btnUnos.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnUnos.Name = "btnUnos";
-            this.btnUnos.Size = new System.Drawing.Size(87, 30);
+            this.btnUnos.Size = new System.Drawing.Size(196, 46);
             this.btnUnos.TabIndex = 0;
             this.btnUnos.Text = "Unos";
             this.btnUnos.UseVisualStyleBackColor = true;
@@ -48,9 +50,10 @@
             // 
             // btnPregled
             // 
-            this.btnPregled.Location = new System.Drawing.Point(35, 80);
+            this.btnPregled.Location = new System.Drawing.Point(52, 122);
+            this.btnPregled.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnPregled.Name = "btnPregled";
-            this.btnPregled.Size = new System.Drawing.Size(87, 32);
+            this.btnPregled.Size = new System.Drawing.Size(196, 49);
             this.btnPregled.TabIndex = 1;
             this.btnPregled.Text = "Pregled";
             this.btnPregled.UseVisualStyleBackColor = true;
@@ -58,9 +61,10 @@
             // 
             // btnFilt
             // 
-            this.btnFilt.Location = new System.Drawing.Point(35, 127);
+            this.btnFilt.Location = new System.Drawing.Point(52, 195);
+            this.btnFilt.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnFilt.Name = "btnFilt";
-            this.btnFilt.Size = new System.Drawing.Size(87, 32);
+            this.btnFilt.Size = new System.Drawing.Size(196, 49);
             this.btnFilt.TabIndex = 2;
             this.btnFilt.Text = "Filtriranje";
             this.btnFilt.UseVisualStyleBackColor = true;
@@ -68,9 +72,10 @@
             // 
             // btnUdom
             // 
-            this.btnUdom.Location = new System.Drawing.Point(35, 174);
+            this.btnUdom.Location = new System.Drawing.Point(52, 268);
+            this.btnUdom.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnUdom.Name = "btnUdom";
-            this.btnUdom.Size = new System.Drawing.Size(87, 34);
+            this.btnUdom.Size = new System.Drawing.Size(196, 52);
             this.btnUdom.TabIndex = 3;
             this.btnUdom.Text = "Udomljavanje";
             this.btnUdom.UseVisualStyleBackColor = true;
@@ -78,9 +83,10 @@
             // 
             // btnStat
             // 
-            this.btnStat.Location = new System.Drawing.Point(35, 223);
+            this.btnStat.Location = new System.Drawing.Point(52, 343);
+            this.btnStat.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnStat.Name = "btnStat";
-            this.btnStat.Size = new System.Drawing.Size(87, 30);
+            this.btnStat.Size = new System.Drawing.Size(196, 46);
             this.btnStat.TabIndex = 4;
             this.btnStat.Text = "Statistika";
             this.btnStat.UseVisualStyleBackColor = true;
@@ -88,9 +94,10 @@
             // 
             // btnIzlaz
             // 
-            this.btnIzlaz.Location = new System.Drawing.Point(166, 132);
+            this.btnIzlaz.Location = new System.Drawing.Point(86, 417);
+            this.btnIzlaz.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnIzlaz.Name = "btnIzlaz";
-            this.btnIzlaz.Size = new System.Drawing.Size(75, 23);
+            this.btnIzlaz.Size = new System.Drawing.Size(112, 35);
             this.btnIzlaz.TabIndex = 5;
             this.btnIzlaz.Text = "Izlaz";
             this.btnIzlaz.UseVisualStyleBackColor = true;
@@ -98,15 +105,17 @@
             // 
             // Pocetna
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(289, 288);
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.ClientSize = new System.Drawing.Size(308, 507);
             this.Controls.Add(this.btnIzlaz);
             this.Controls.Add(this.btnStat);
             this.Controls.Add(this.btnUdom);
             this.Controls.Add(this.btnFilt);
             this.Controls.Add(this.btnPregled);
             this.Controls.Add(this.btnUnos);
+            this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "Pocetna";
             this.Text = "Form1";
             this.ResumeLayout(false);

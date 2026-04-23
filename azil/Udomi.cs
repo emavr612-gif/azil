@@ -18,6 +18,9 @@ namespace azil
             InitializeComponent();
         }
 
+        List<string> prikazLista = new List<string>();
+        List<string> originalLista = new List<string>();
+
         private void frmUdomi_Load(object sender, EventArgs e)
         {
             lstZivotinje.Items.Clear();
@@ -29,28 +32,38 @@ namespace azil
 
             foreach (string linija in linije)
             {
-                string[] podaci = linija.Split('|');
+                    string[] podaci = linija.Split('|');
 
-                if (podaci[6] == "U azilu")
-                {
-                    lstZivotinje.Items.Add(linija);
-                }
+                    if (podaci.Length < 7)
+                        continue;
+
+                    if (podaci[6] == "U azilu")
+                    {
+                        string prikaz = $"{podaci[1]} | {podaci[2]} | {podaci[3]} | Dob: {podaci[5]}";
+
+                        lstZivotinje.Items.Add(prikaz);
+                        originalLista.Add(linija);
+                    }
             }
         }
 
 
         private void lstZivotinje_SelectedIndexChanged(object sender, EventArgs e)
         {
+
             if (lstZivotinje.SelectedItem == null)
                 return;
 
-            string zapis = lstZivotinje.SelectedItem.ToString();
+            string zapis = originalLista[lstZivotinje.SelectedIndex];
             string[] podaci = zapis.Split('|');
 
             string putanja = podaci[7];
 
             if (File.Exists(putanja))
+            {
                 pbSlika.Image = Image.FromFile(putanja);
+                pbSlika.SizeMode = PictureBoxSizeMode.StretchImage;
+            }
         }
 
         private void txtUdomitelj_TextChanged(object sender, EventArgs e)
