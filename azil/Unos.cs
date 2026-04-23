@@ -21,12 +21,14 @@ namespace azil
         string Slika = "";
         private void btnUcitaj_Click(object sender, EventArgs e)
         {
-            openFileDialog1.Filter = "image Files|*.jpg;* jpeg;*.png";
+            openFileDialog1.Filter = "Slike (*.jpg;*.png)|*.jpg;*.png";
 
             if (openFileDialog1.ShowDialog() == DialogResult.OK)
             {
                 Slika = openFileDialog1.FileName;
+
                 pb.Image = Image.FromFile(Slika);
+                pb.SizeMode = PictureBoxSizeMode.StretchImage;
             }
         }
 
@@ -84,6 +86,7 @@ namespace azil
         {
 
         }
+        
 
         private void btnSpremi_Click(object sender, EventArgs e)
         {
@@ -98,12 +101,9 @@ namespace azil
             string cijepljen = cbCijep.Checked ? "DA" : "NE";
             string kastriran = cbKast.Checked ? "DA" : "NE";
 
-            string zapis = id + "|" + ime + "|" + vrsta + "|" + pasmina + "|" +
-                           spol + "|" + dob + "|" + status + "|" + Slika + "|" +
-                           datumDolaska + "|-|" + cijepljen + "|" + kastriran +
-                           "|" + txtNapomena.Text + "|-| -";
+            string linija = $"{id}|{ime}|{vrsta}|{pasmina}|{spol}|{dob}|{status}|{Slika}|{datumDolaska}";
 
-            File.AppendAllText("zivotinje.txt", zapis + Environment.NewLine);
+            File.AppendAllText("zivotinje.txt", linija + Environment.NewLine);
 
             MessageBox.Show("Životinja uspješno spremljena!");
         }

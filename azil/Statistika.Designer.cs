@@ -28,37 +28,32 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Statistika));
             this.lstStats = new System.Windows.Forms.ListBox();
-            this.btnUcitaj = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // lstStats
             // 
             this.lstStats.FormattingEnabled = true;
-            this.lstStats.Location = new System.Drawing.Point(12, 22);
+            this.lstStats.ItemHeight = 20;
+            this.lstStats.Location = new System.Drawing.Point(39, 35);
+            this.lstStats.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.lstStats.Name = "lstStats";
-            this.lstStats.Size = new System.Drawing.Size(232, 108);
+            this.lstStats.Size = new System.Drawing.Size(346, 164);
             this.lstStats.TabIndex = 0;
             this.lstStats.SelectedIndexChanged += new System.EventHandler(this.lstStats_SelectedIndexChanged);
             // 
-            // btnUcitaj
-            // 
-            this.btnUcitaj.Location = new System.Drawing.Point(75, 148);
-            this.btnUcitaj.Name = "btnUcitaj";
-            this.btnUcitaj.Size = new System.Drawing.Size(113, 34);
-            this.btnUcitaj.TabIndex = 1;
-            this.btnUcitaj.Text = "Ucitaj";
-            this.btnUcitaj.UseVisualStyleBackColor = true;
-            // 
             // Statistika
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.btnUcitaj);
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.ClientSize = new System.Drawing.Size(433, 240);
             this.Controls.Add(this.lstStats);
+            this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "Statistika";
             this.Text = "Statistika";
+            this.Load += new System.EventHandler(this.Statistika_Load);
             this.ResumeLayout(false);
 
         }
@@ -66,6 +61,5 @@
         #endregion
 
         private System.Windows.Forms.ListBox lstStats;
-        private System.Windows.Forms.Button btnUcitaj;
     }
 }

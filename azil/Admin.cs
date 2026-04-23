@@ -33,8 +33,11 @@ namespace azil
                 string[] p = linija.Split('|');
 
                 string vrsta = p[2];
-                int dob = int.Parse(p[5]);
                 string status = p[6];
+
+                int dob;
+                if (!int.TryParse(p[5], out dob))
+                    continue;
 
                 dobi.Add(dob);
 
@@ -54,7 +57,7 @@ namespace azil
 
             statistika.Add("Ukupan broj životinja: " + ukupno);
             statistika.Add("Trenutno u azilu: " + uAzilu);
-            statistika.Add("Udomljene životinje: " + udomljeni);
+            statistika.Add("Udomljene životinje: " +  udomljeni);
             statistika.Add("Prosječna dob: " + prosjek.ToString("0.0"));
 
             statistika.Add(" Broj po vrstama ");

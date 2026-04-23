@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Unos));
             this.txtIme = new System.Windows.Forms.TextBox();
             this.txtVrsta = new System.Windows.Forms.TextBox();
             this.txtPasmina = new System.Windows.Forms.TextBox();
@@ -42,33 +43,38 @@
             this.pb = new System.Windows.Forms.PictureBox();
             this.btnSpremi = new System.Windows.Forms.Button();
             this.btnUcitaj = new System.Windows.Forms.Button();
+            this.groupBox1 = new System.Windows.Forms.GroupBox();
             ((System.ComponentModel.ISupportInitialize)(this.nud1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pb)).BeginInit();
+            this.groupBox1.SuspendLayout();
             this.SuspendLayout();
             // 
             // txtIme
             // 
-            this.txtIme.Location = new System.Drawing.Point(28, 31);
+            this.txtIme.Location = new System.Drawing.Point(13, 23);
+            this.txtIme.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtIme.Name = "txtIme";
-            this.txtIme.Size = new System.Drawing.Size(131, 20);
+            this.txtIme.Size = new System.Drawing.Size(194, 26);
             this.txtIme.TabIndex = 0;
             this.txtIme.Text = "Ime";
             this.txtIme.TextChanged += new System.EventHandler(this.txtIme_TextChanged);
             // 
             // txtVrsta
             // 
-            this.txtVrsta.Location = new System.Drawing.Point(28, 67);
+            this.txtVrsta.Location = new System.Drawing.Point(13, 78);
+            this.txtVrsta.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtVrsta.Name = "txtVrsta";
-            this.txtVrsta.Size = new System.Drawing.Size(131, 20);
+            this.txtVrsta.Size = new System.Drawing.Size(194, 26);
             this.txtVrsta.TabIndex = 1;
             this.txtVrsta.Text = "Vrsta";
             this.txtVrsta.TextChanged += new System.EventHandler(this.txtVrsta_TextChanged);
             // 
             // txtPasmina
             // 
-            this.txtPasmina.Location = new System.Drawing.Point(28, 103);
+            this.txtPasmina.Location = new System.Drawing.Point(13, 133);
+            this.txtPasmina.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtPasmina.Name = "txtPasmina";
-            this.txtPasmina.Size = new System.Drawing.Size(131, 20);
+            this.txtPasmina.Size = new System.Drawing.Size(194, 26);
             this.txtPasmina.TabIndex = 2;
             this.txtPasmina.Text = "Pasmina";
             this.txtPasmina.TextChanged += new System.EventHandler(this.txtPasmina_TextChanged);
@@ -76,9 +82,10 @@
             // rbM
             // 
             this.rbM.AutoSize = true;
-            this.rbM.Location = new System.Drawing.Point(28, 145);
+            this.rbM.Location = new System.Drawing.Point(13, 198);
+            this.rbM.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.rbM.Name = "rbM";
-            this.rbM.Size = new System.Drawing.Size(34, 17);
+            this.rbM.Size = new System.Drawing.Size(47, 24);
             this.rbM.TabIndex = 3;
             this.rbM.TabStop = true;
             this.rbM.Text = "M";
@@ -88,9 +95,10 @@
             // rbZ
             // 
             this.rbZ.AutoSize = true;
-            this.rbZ.Location = new System.Drawing.Point(68, 145);
+            this.rbZ.Location = new System.Drawing.Point(73, 198);
+            this.rbZ.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.rbZ.Name = "rbZ";
-            this.rbZ.Size = new System.Drawing.Size(32, 17);
+            this.rbZ.Size = new System.Drawing.Size(44, 24);
             this.rbZ.TabIndex = 4;
             this.rbZ.TabStop = true;
             this.rbZ.Text = "Ž";
@@ -99,26 +107,29 @@
             // 
             // nud1
             // 
-            this.nud1.Location = new System.Drawing.Point(106, 145);
+            this.nud1.Location = new System.Drawing.Point(130, 198);
+            this.nud1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.nud1.Name = "nud1";
-            this.nud1.Size = new System.Drawing.Size(53, 20);
+            this.nud1.Size = new System.Drawing.Size(80, 26);
             this.nud1.TabIndex = 5;
             this.nud1.ValueChanged += new System.EventHandler(this.nud1_ValueChanged);
             // 
             // dateTimePicker1
             // 
-            this.dateTimePicker1.Location = new System.Drawing.Point(28, 180);
+            this.dateTimePicker1.Location = new System.Drawing.Point(13, 252);
+            this.dateTimePicker1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.dateTimePicker1.Name = "dateTimePicker1";
-            this.dateTimePicker1.Size = new System.Drawing.Size(131, 20);
+            this.dateTimePicker1.Size = new System.Drawing.Size(194, 26);
             this.dateTimePicker1.TabIndex = 6;
             this.dateTimePicker1.ValueChanged += new System.EventHandler(this.dateTimePicker1_ValueChanged);
             // 
             // cbCijep
             // 
             this.cbCijep.AutoSize = true;
-            this.cbCijep.Location = new System.Drawing.Point(28, 215);
+            this.cbCijep.Location = new System.Drawing.Point(13, 306);
+            this.cbCijep.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.cbCijep.Name = "cbCijep";
-            this.cbCijep.Size = new System.Drawing.Size(65, 17);
+            this.cbCijep.Size = new System.Drawing.Size(94, 24);
             this.cbCijep.TabIndex = 7;
             this.cbCijep.Text = "Cijepljen";
             this.cbCijep.UseVisualStyleBackColor = true;
@@ -127,9 +138,10 @@
             // cbKast
             // 
             this.cbKast.AutoSize = true;
-            this.cbKast.Location = new System.Drawing.Point(99, 215);
+            this.cbKast.Location = new System.Drawing.Point(119, 306);
+            this.cbKast.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.cbKast.Name = "cbKast";
-            this.cbKast.Size = new System.Drawing.Size(67, 17);
+            this.cbKast.Size = new System.Drawing.Size(98, 24);
             this.cbKast.TabIndex = 8;
             this.cbKast.Text = "Kastriran";
             this.cbKast.UseVisualStyleBackColor = true;
@@ -137,9 +149,10 @@
             // 
             // txtNapomena
             // 
-            this.txtNapomena.Location = new System.Drawing.Point(28, 250);
+            this.txtNapomena.Location = new System.Drawing.Point(13, 360);
+            this.txtNapomena.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtNapomena.Name = "txtNapomena";
-            this.txtNapomena.Size = new System.Drawing.Size(131, 20);
+            this.txtNapomena.Size = new System.Drawing.Size(194, 26);
             this.txtNapomena.TabIndex = 9;
             this.txtNapomena.Text = "Napomena";
             this.txtNapomena.TextChanged += new System.EventHandler(this.txtNapomena_TextChanged);
@@ -150,18 +163,20 @@
             // 
             // pb
             // 
-            this.pb.Location = new System.Drawing.Point(188, 37);
+            this.pb.Location = new System.Drawing.Point(282, 57);
+            this.pb.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.pb.Name = "pb";
-            this.pb.Size = new System.Drawing.Size(138, 140);
+            this.pb.Size = new System.Drawing.Size(207, 215);
             this.pb.TabIndex = 10;
             this.pb.TabStop = false;
             this.pb.Click += new System.EventHandler(this.pb_Click);
             // 
             // btnSpremi
             // 
-            this.btnSpremi.Location = new System.Drawing.Point(207, 243);
+            this.btnSpremi.Location = new System.Drawing.Point(321, 347);
+            this.btnSpremi.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnSpremi.Name = "btnSpremi";
-            this.btnSpremi.Size = new System.Drawing.Size(87, 32);
+            this.btnSpremi.Size = new System.Drawing.Size(130, 49);
             this.btnSpremi.TabIndex = 11;
             this.btnSpremi.Text = "Spremi";
             this.btnSpremi.UseVisualStyleBackColor = true;
@@ -169,38 +184,52 @@
             // 
             // btnUcitaj
             // 
-            this.btnUcitaj.Location = new System.Drawing.Point(197, 183);
+            this.btnUcitaj.Location = new System.Drawing.Point(296, 282);
+            this.btnUcitaj.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnUcitaj.Name = "btnUcitaj";
-            this.btnUcitaj.Size = new System.Drawing.Size(112, 23);
+            this.btnUcitaj.Size = new System.Drawing.Size(168, 35);
             this.btnUcitaj.TabIndex = 12;
             this.btnUcitaj.Text = "Ucitaj sliku";
             this.btnUcitaj.UseVisualStyleBackColor = true;
             this.btnUcitaj.Click += new System.EventHandler(this.btnUcitaj_Click);
             // 
+            // groupBox1
+            // 
+            this.groupBox1.Controls.Add(this.txtPasmina);
+            this.groupBox1.Controls.Add(this.txtIme);
+            this.groupBox1.Controls.Add(this.txtVrsta);
+            this.groupBox1.Controls.Add(this.rbM);
+            this.groupBox1.Controls.Add(this.txtNapomena);
+            this.groupBox1.Controls.Add(this.rbZ);
+            this.groupBox1.Controls.Add(this.cbKast);
+            this.groupBox1.Controls.Add(this.nud1);
+            this.groupBox1.Controls.Add(this.cbCijep);
+            this.groupBox1.Controls.Add(this.dateTimePicker1);
+            this.groupBox1.Location = new System.Drawing.Point(34, 41);
+            this.groupBox1.Name = "groupBox1";
+            this.groupBox1.Size = new System.Drawing.Size(221, 396);
+            this.groupBox1.TabIndex = 13;
+            this.groupBox1.TabStop = false;
+            this.groupBox1.Text = "Podatci";
+            // 
             // Unos
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(358, 312);
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.ClientSize = new System.Drawing.Size(537, 480);
+            this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.btnUcitaj);
             this.Controls.Add(this.btnSpremi);
             this.Controls.Add(this.pb);
-            this.Controls.Add(this.txtNapomena);
-            this.Controls.Add(this.cbKast);
-            this.Controls.Add(this.cbCijep);
-            this.Controls.Add(this.dateTimePicker1);
-            this.Controls.Add(this.nud1);
-            this.Controls.Add(this.rbZ);
-            this.Controls.Add(this.rbM);
-            this.Controls.Add(this.txtPasmina);
-            this.Controls.Add(this.txtVrsta);
-            this.Controls.Add(this.txtIme);
+            this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "Unos";
             this.Text = "Unos";
             ((System.ComponentModel.ISupportInitialize)(this.nud1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pb)).EndInit();
+            this.groupBox1.ResumeLayout(false);
+            this.groupBox1.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -220,5 +249,6 @@
         private System.Windows.Forms.PictureBox pb;
         private System.Windows.Forms.Button btnSpremi;
         private System.Windows.Forms.Button btnUcitaj;
+        private System.Windows.Forms.GroupBox groupBox1;
     }
 }
